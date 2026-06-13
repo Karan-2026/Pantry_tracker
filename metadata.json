@@ -1,0 +1,6 @@
+{
+  "name": "Pantry Tracker & Recipe Assistant",
+  "description": "Smart pantry inventory manager and AI-powered recipe generator with expense tracking and currency customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
